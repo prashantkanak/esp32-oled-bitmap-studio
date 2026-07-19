@@ -1,0 +1,6 @@
+from oled_bitmap_studio.processing.resize import resize_image
+from oled_bitmap_studio.processing.dithering import apply_dithering
+from oled_bitmap_studio.processing.threshold import apply_image_controls, apply_threshold, estimate_oled_quality
+from oled_bitmap_studio.processing.crop import crop_image
+from oled_bitmap_studio.processing.face_detection import FaceDetector
+from oled_bitmap_studio.processing.bitmap_generator import pack_bits, generate_cpp_array, generate_arduino_example
